@@ -96,6 +96,7 @@ See [datasets/README.md](datasets/README.md)
 | [Sage 2.3.0 frozen alkane parameters](submissions/2026-06-04-Sage-2.3.0-alkane) | openff_unconstrained-2.3.0-frozen-alkane-params.offxml | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20563242.svg)](https://doi.org/10.5281/zenodo.20563242)
 | [Rosemary-3.0.0-alpha1b](submissions/2026-06-19-Rosemary-alpha1b) | openff_no_water_unconstrained-3.0.0-alpha1b.offxml | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20767908.svg)](https://doi.org/10.5281/zenodo.20767908)
 | [Rosemary-3.0.0-alpha1c](submissions/2026-06-19-Rosemary-alpha1c) | openff_no_water_unconstrained-3.0.0-alpha1c.offxml | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20768009.svg)](https://doi.org/10.5281/zenodo.20768009)
+| [Rosemary-3.0.0-alpha2b](submissions/2026-10-12-Rosemary-alpha2b) | rosemary-3.0.0-alpha1b-nmr-1e3-opc3_unconstrained.offxml | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23309703.svg)](https://doi.org/10.5281/zenodo.23309703)
 
 <!-- ENDOFTABLE -->
 
