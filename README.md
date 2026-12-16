@@ -97,6 +97,7 @@ See [datasets/README.md](datasets/README.md)
 | [Rosemary Null-0.0.3-4-mer](submissions/2026-12-04-protein-null-qm) | null-0.0.3-4-mer_unconstrained.offxml | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24850327.svg)](https://doi.org/10.5281/zenodo.24850327)
 | [Rosemary-3.0.0-alpha1b](submissions/2026-06-19-Rosemary-alpha1b) | openff_no_water_unconstrained-3.0.0-alpha1b.offxml | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20767908.svg)](https://doi.org/10.5281/zenodo.20767908)
 | [Rosemary-3.0.0-alpha1c](submissions/2026-06-19-Rosemary-alpha1c) | openff_no_water_unconstrained-3.0.0-alpha1c.offxml | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20768009.svg)](https://doi.org/10.5281/zenodo.20768009)
+| [Rosemary-3.0.0-alpha2b](submissions/2026-10-12-Rosemary-alpha2b) | rosemary-3.0.0-alpha1b-nmr-1e3-opc3_unconstrained.offxml | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23309703.svg)](https://doi.org/10.5281/zenodo.23309703)
 
 <!-- ENDOFTABLE -->
 
